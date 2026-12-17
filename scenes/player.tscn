@@ -81,7 +81,7 @@ shape = SubResource("RectangleShape2D_3vyb7")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=210850530]
 texture_filter = 1
 sprite_frames = SubResource("SpriteFrames_sgp6g")
-frame_progress = 0.4771479
+frame_progress = 0.90434146
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=696157336]
 offset = Vector2(45, 0)

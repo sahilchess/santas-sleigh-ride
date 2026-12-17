@@ -1,8 +1,11 @@
 [gd_scene format=3 uid="uid://dgsnukat0888l"]
 
+[ext_resource type="Script" uid="uid://75tobqk03cg2" path="res://scripts/top_bottom_plane.gd" id="1_x486c"]
+
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_ohmq3"]
 
 [node name="topBottomPlane" type="Area2D" unique_id=556989996]
+script = ExtResource("1_x486c")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=664594369]
 shape = SubResource("WorldBoundaryShape2D_ohmq3")
