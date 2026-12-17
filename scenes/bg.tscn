@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://bp1f4affb4meu"]
+
+[ext_resource type="Texture2D" uid="uid://dauklpbidygd1" path="res://assets/pixel/background/bg_full.png" id="1_anprf"]
+
+[node name="bg" type="Sprite2D" unique_id=1027557603]
+texture_filter = 1
+scale = Vector2(4, 4)
+texture = ExtResource("1_anprf")
+centered = false
